@@ -1,4 +1,4 @@
-# This page is about InventoryComponentBase
+# This page describes InventoryComponentBase
 
 [日本語](#日本語)<br>
 [English](#English)<br>
