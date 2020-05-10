@@ -1,6 +1,6 @@
 # This page describes InventorySystemEnums and InventorySystemStructs
 
-[日本語](#日本語)
+[日本語](#日本語)<br>
 [English](#English)
 
 [InventorySystemEnums.h](https://github.com/pto8913/UE4-InventorySystem/blob/master/Source/InventorySystem/Public/Templates/InventorySystemEnums.h)<br>
